@@ -1,0 +1,29 @@
+name: mindful_guitar
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  audioplayers: ^6.0.0
+  google_generative_ai: ^0.4.7
+  http: ^1.2.0            # Needed to download the JSON beatmap from your storage URL
+  path_provider: ^2.1.2   # Needed to cache active songs locally so they don't re-download every second
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/
+    - assets/lesson_plan.json
+    - assets/test_lesson.mp3
