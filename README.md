@@ -49,3 +49,8 @@ Inside the **Flutter app**, learners get a calm, dark-mode practice workspace fe
 * **Offline-First Fallback:** Even without a live Groq API key, the Flutter client reads pre-verified capo, chord, and note timing data straight from `assets/lesson_plan.json` so the fretboard and tablature always work.
 
 <img width="1332" height="707" alt="image" src="https://github.com/user-attachments/assets/b8354996-4aeb-41f6-8401-f3d2bcffc338" />
+<img width="1347" height="698" alt="image" src="https://github.com/user-attachments/assets/68fc74a6-2660-43ae-be32-59f295168da9" />
+<img width="1342" height="700" alt="image" src="https://github.com/user-attachments/assets/64b45d89-9bca-45fe-80f1-39058ce54354" />
+<img width="1343" height="697" alt="image" src="https://github.com/user-attachments/assets/89f3d898-73da-479b-b4ab-c051f79ace5e" />
+<img width="1327" height="702" alt="image" src="https://github.com/user-attachments/assets/06c0b04d-2e8b-4316-a35a-5622bb5954e8" />
+<img width="1340" height="701" alt="image" src="https://github.com/user-attachments/assets/a5a1a12d-2f6e-45a4-9de0-a95011404d5c" />
